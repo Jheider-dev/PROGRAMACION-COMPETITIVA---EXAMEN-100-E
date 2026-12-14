@@ -1,0 +1,25 @@
+// Ejercicio 18: Descuento de compras
+#include <iostream>
+#include <string>
+#include <cstdlib>
+#include <ctime>
+using namespace std;
+
+int main() {
+  float importe, descuento, total;
+  cout << "Ingrese el importe: ";
+  cin >> importe;
+  if (importe >= 1000) {
+    descuento = importe * 0.15;
+  } else if (importe >= 500) {
+    descuento = importe * 0.10;
+  } else if (importe >= 100) {
+    descuento = importe * 0.05;
+  } else {
+    descuento = 0;
+  }
+  total = importe - descuento;
+  cout << "Descuento: " << descuento << endl;
+  cout << "Total a pagar: " << total;
+  return 0;
+}
